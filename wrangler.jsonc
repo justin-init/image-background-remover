@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "image-background-remover",
+  "pages_build_output_dir": "./out",
+  "compatibility_date": "2026-08-12",
+  "services": [
+    {
+      "binding": "BACKGROUND_REMOVAL_API",
+      "service": "image-background-remover-api"
+    }
+  ]
+}

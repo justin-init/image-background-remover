@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "image-background-remover-api",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-08-12",
+  "workers_dev": false,
+  "secrets": {
+    "required": ["REMOVE_BG_API_KEY", "TURNSTILE_SECRET_KEY"]
+  },
+  "ratelimits": [
+    {
+      "name": "RATE_LIMITER",
+      "namespace_id": "1170512921",
+      "simple": {
+        "limit": 5,
+        "period": 60
+      }
+    }
+  ]
+}
