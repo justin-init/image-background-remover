@@ -4,6 +4,7 @@
   "main": "worker/index.ts",
   "compatibility_date": "2026-08-12",
   "workers_dev": false,
+  "preview_urls": false,
   "secrets": {
     "required": ["REMOVE_BG_API_KEY", "TURNSTILE_SECRET_KEY"]
   },
